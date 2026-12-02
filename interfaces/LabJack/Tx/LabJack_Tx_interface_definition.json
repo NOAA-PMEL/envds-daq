@@ -1,0 +1,247 @@
+{
+    "attributes": {
+        "type": {
+            "type": "char",
+            "data": "LabJack"
+        },
+        "name": {
+            "type": "char",
+            "data": "Tx"
+        },
+        "model": {
+            "type": "char",
+            "data": "T4"
+        },
+        "host": {
+            "type": "char",
+            "data": "localhost"
+        },
+        "description": {
+            "type": "char",
+            "data": "US converters serial to ethernet server"
+        },
+        "tags": {
+            "type": "char",
+            "data": "testing, LabJack, Tx, T4, T7, serial, tcp, ethernet, interface"
+        },
+        "format_version": {
+            "type": "char",
+            "data": "1.0.0"
+        }
+    },
+    "path_types": {
+        "ADC": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "labjack_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "ADCClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "channel": {
+                    "type": "int",
+                    "data": 0
+                },
+                "sample_mode": {
+                    "type": "string",
+                    "data": "polled"
+                },
+                "unpolled_interval_handle": {
+                    "type": "int",
+                    "data": 1
+                },
+                "unpolled_sample_frequency_sec": {
+                    "type": "double",
+                    "data": 1.0
+                }
+            }
+        },
+        "DAC": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "labjack_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "DACClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "channel": {
+                    "type": "string",
+                    "data": "FIO0"
+                }
+            }
+        },
+        "DIO": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "labjack_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "DIOClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "channel": {
+                    "type": "string",
+                    "data": "FIO0"
+                }
+            }
+        },
+        "PWM": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "labjack_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "PWMClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "pwm_channel": {
+                    "type": "int",
+                    "data": 6
+                },
+                "clock_channel": {
+                    "type": "int",
+                    "data": 0
+                },
+                "clock_divisor": {
+                    "type": "int",
+                    "data": 1
+                },
+                "clock_core_frequency": {
+                    "type": "int",
+                    "data": 80000000
+                },
+                "clock_desired_frequency": {
+                    "type": "int",
+                    "data": 25000
+                }
+            }
+        },
+        "COUNTER": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "envds.daq.clients.tcp_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "TCPClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "channel": {
+                    "type": "int",
+                    "data": 7
+                },
+                "sample_mode": {
+                    "type": "string",
+                    "data": "polled"
+                },
+                "unpolled_interval_handle": {
+                    "type": "int",
+                    "data": 1
+                },
+                "unpolled_sample_frequency_sec": {
+                    "type": "double",
+                    "data": 1.0
+                }
+            }
+        },
+        "I2C": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "labjack_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "I2CClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "sda_channel": {
+                    "type": "int",
+                    "data": 2
+                },
+                "scl_channel": {
+                    "type": "int",
+                    "data": 3
+                },
+                "speed_throttle": {
+                    "type": "int",
+                    "data": 65516
+                }
+            }
+        },
+        "SPI": {
+            "attributes": {
+                "client_module": {
+                    "type": "string",
+                    "data": "envds.daq.clients.tcp_client"
+                },
+                "client_class": {
+                    "type": "string",
+                    "data": "TCPClient"
+                },
+                "host": {
+                    "type": "string",
+                    "data": ""
+                },
+                "cs_channel": {
+                    "type": "int",
+                    "data": 2
+                },
+                "clk_channel": {
+                    "type": "int",
+                    "data": 3
+                },
+                "miso_channel": {
+                    "type": "int",
+                    "data": 2
+                },
+                "mosi_channel": {
+                    "type": "int",
+                    "data": 3
+                },
+                "mode": {
+                    "type": "int",
+                    "data": 1
+                },
+                "options": {
+                    "type": "int",
+                    "data": 0
+                },
+                "speed_throttle": {
+                    "type": "int",
+                    "data": 65516
+                }
+            }
+        }
+    },
+    "paths": {}
+}
